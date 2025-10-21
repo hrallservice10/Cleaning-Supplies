@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบเบิกจ่ายวัสดุ</title>
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2563eb;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .info {
+            background: #eff6ff;
+            border-left: 4px solid #2563eb;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .success {
+            background: #f0fdf4;
+            border-left: 4px solid #22c55e;
+        }
+        
+        .code-block {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 15px 0;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+        }
+        
+        .step {
+            margin: 25px 0;
+            padding: 20px;
+            background: #fafafa;
+            border-radius: 8px;
+            border-left: 3px solid #f59e0b;
+        }
+        
+        .step h3 {
+            color: #f59e0b;
+            margin-top: 0;
+        }
+        
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        .highlight {
+            background: #fef3c7;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏭 ระบบเบิกจ่ายวัสดุ</h1>
+        
+        <div class="success">
+            <h3>✅ ระบบพร้อมใช้งาน</h3>
+            <p>Google Apps Script URL: <span class="highlight">https://script.google.com/macros/s/AKfycby7yg0AT8_wdBN_fF669FU919Kq1nXbevH6WJgwPqoyOHQcMYriKf3LJUgxbSpxIJOQ6w/exec</span></p>
+            <p>Google Sheet ID: <span class="highlight">1rtkxHJ6OIY4yBQUFJ-Y4LooIbI23a9B92XvARY4Mvgs</span></p>
+        </div>
+
+        <div class="step">
+            <h3>📋 ข้อมูลที่บันทึก</h3>
+            <ul>
+                <li><strong>การเบิก:</strong> วันที่, จุดเบิก, ผู้เบิก, รายการสินค้า, จำนวน, หมายเหตุ</li>
+                <li><strong>การซื้อ:</strong> วันที่, บริษัท/ร้านค้า, รายการสินค้า, จำนวน, ผู้บันทึก</li>
+                <li><strong>ตรวจสต็อก:</strong> วันที่, รายการสินค้า, สต็อกระบบ vs จริง, ส่วนต่าง</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3>👥 ผู้ใช้งานระบบ</h3>
+            <ul>
+                <li><strong>Admin:</strong> ดู Dashboard, จัดการสินค้า, ตรวจสต็อก, ซื้อวัสดุ</li>
+                <li><strong>Maid:</strong> เบิกวัสดุ, ดูประวัติการเบิกของตนเอง</li>
+            </ul>
+        </div>
+
+        <div class="info">
+            <h3>📊 Google Sheets Structure</h3>
+            <p>ระบบจะสร้าง Sheet อัตโนมัติ:</p>
+            <ul>
+                <li><strong>"การเบิก":</strong> บันทึกการเบิกวัสดุทั้งหมด</li>
+                <li><strong>"การซื้อ":</strong> บันทึกการสั่งซื้อวัสดุ</li>
+                <li><strong>"ตรวจสต็อก":</strong> บันทึกการตรวจสอบสต็อก</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3>🔧 การตั้งค่า Google Apps Script</h3>
+            <ol>
+                <li>ไปที่ <a href="https://script.google.com" target="_blank">script.google.com</a></li>
+                <li>สร้างโปรเจกต์ใหม่</li>
+                <li>วางโค้ด Code.gs</li>
+                <li>Deploy เป็น Web App</li>
+                <li>ตั้งค่า: Execute as "Me", Access "Anyone"</li>
+            </ol>
+        </div>
+
+        <div class="success">
+            <p><strong>🚀 ระบบพร้อมใช้งาน!</strong> สต็อกทุกรายการเริ่มต้นที่ 0 แล้ว</p>
+        </div>
+    </div>
+</body>
+</html>
